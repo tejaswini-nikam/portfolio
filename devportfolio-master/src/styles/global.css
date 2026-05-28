@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #020617;
+  --text: #ffffff;
+  --muted: #cbd5e1;
+  --accent: #3b82f6;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: "Poppins", sans-serif;
+}
+
+/* Dark section headings except hero */
+section:not(#hero) h1,
+section:not(#hero) h2 {
+  color: white;
+}
+
+p {
+  line-height: 1.8;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* White card text */
+.bg-white h3,
+.bg-white h4 {
+  color: #111827;
+}
+
+.bg-white p,
+.bg-white li,
+.bg-white span {
+  color: #334155;
+}
+
+/* Hero */
+#hero {
+  background: white;
+}
+
+#hero h2 {
+  color: #475569 !important;
+}
+
+#hero .hero-intro {
+  color: #0f172a !important;
+}
+
+#hero .hero-name {
+  color: var(--accent) !important;
+}
+
+#hero p {
+  color: #64748b !important;
+}
+
+/* Code card */
+#hero pre {
+  margin: 0;
+  white-space: pre-wrap;
+  font-size: 0.95rem;
+  line-height: 1.8;
+}

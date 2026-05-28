@@ -1,0 +1,171 @@
+---
+import { siteConfig } from "../config";
+---
+
+<div
+  id="hero"
+  class="relative isolate overflow-hidden bg-white py-24 md:min-h-screen"
+  style={`--accent-color: ${siteConfig.accentColor}`}
+>
+  <!-- Blurred gradient background -->
+  <div class="absolute inset-0 -z-10 overflow-hidden">
+    <!-- top-left blob -->
+    <div
+      class="absolute -top-32 -left-24 h-[420px] w-[420px] rounded-full blur-3xl opacity-25"
+      style={`background:${siteConfig.accentColor}`}
+    ></div>
+
+    <!-- bottom-right blob -->
+    <div
+      class="absolute bottom-[-120px] right-[-80px] h-[380px] w-[380px] rounded-full blur-3xl opacity-20"
+      style={`background:${siteConfig.accentColor}`}
+    ></div>
+
+    <!-- soft white overlay -->
+    <div
+      class="absolute inset-0 bg-gradient-to-b from-white/40 via-white to-white"
+    ></div>
+  </div>
+
+  <!-- Main Hero -->
+  <div
+    class="mx-auto max-w-7xl px-8 sm:px-12 md:px-24 min-h-[80vh] grid grid-cols-1 md:grid-cols-2 items-center gap-16"
+  >
+    <!-- LEFT CONTENT -->
+    <div class="max-w-3xl">
+      <h2 class="text-xl sm:text-2xl md:text-4xl font-semibold text-slate-800">
+        Hello 👋
+      </h2>
+
+      <h1
+        class="mt-6 text-5xl sm:text-6xl md:text-7xl font-bold tracking-tight text-slate-900"
+      >
+        <span>I'm </span>
+        <span class="text-[var(--accent-color)]">{siteConfig.name}</span>
+      </h1>
+
+      <p
+        class="mt-6 text-lg sm:text-xl md:text-2xl leading-relaxed text-slate-600 max-w-2xl"
+      >
+        {siteConfig.title}
+      </p>
+    </div>
+
+    <!-- Mobile Tech Stack -->
+<div class="mt-8 flex flex-wrap justify-center md:hidden gap-3">
+  <span class="rounded-full bg-white px-4 py-2 text-sm shadow-md text-slate-700">React</span>
+  <span class="rounded-full bg-white px-4 py-2 text-sm shadow-md text-slate-700">JavaScript</span>
+  <span class="rounded-full bg-white px-4 py-2 text-sm shadow-md text-slate-700">Node.js</span>
+  <span class="rounded-full bg-white px-4 py-2 text-sm shadow-md text-slate-700">MongoDB</span>
+  
+</div>
+
+   <!-- RIGHT CONTENT -->
+<div class="hidden md:flex justify-center items-center relative h-[420px]">
+
+  <!-- center glow -->
+  <div
+    class="absolute h-72 w-72 rounded-full blur-3xl opacity-20"
+    style={`background:${siteConfig.accentColor}`}
+  ></div>
+
+  <!-- center circle -->
+  <div
+    class="relative flex h-32 w-32 items-center justify-center rounded-full bg-white shadow-xl border border-slate-100 text-xl font-semibold text-slate-700"
+  >
+    👩‍💻
+  </div>
+
+  <!-- floating skill pills -->
+  <div class="absolute top-8 left-20 rounded-full bg-white px-5 py-2 shadow-md text-slate-700 font-medium">
+    React
+  </div>
+
+  <div class="absolute top-20 right-16 rounded-full bg-white px-5 py-2 shadow-md text-slate-700 font-medium">
+    JavaScript
+  </div>
+
+  <div class="absolute bottom-24 left-16 rounded-full bg-white px-5 py-2 shadow-md text-slate-700 font-medium">
+    Node.js
+  </div>
+
+  <div class="absolute bottom-12 right-20 rounded-full bg-white px-5 py-2 shadow-md text-slate-700 font-medium">
+    MongoDB
+  </div>
+
+  <div class="absolute bottom-2 left-1/2 -translate-x-1/2 rounded-full bg-white px-5 py-2 shadow-md text-slate-700 font-medium">
+    DevOps
+  </div>
+
+</div>
+
+<pre>{`const developer = {
+  name: "${siteConfig.name}",
+  role: "Full Stack Developer",
+  skills: ["React", "Node.js", "MongoDB"],
+  passion: "Building impactful products",
+  availableForWork: true
+};`}</pre>
+
+        <!-- top badge -->
+        <div
+          class="absolute -top-5 -right-5 rounded-xl bg-white px-4 py-2 text-sm font-medium text-slate-700 shadow-lg"
+        >
+          ⚡ Full Stack Developer
+        </div>
+
+        <!-- bottom badge -->
+        <div
+          class="absolute -bottom-5 -left-5 rounded-xl bg-[var(--accent-color)] px-4 py-2 text-sm font-medium text-white shadow-lg"
+        >
+          React • Node • MongoDB
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Social Links -->
+  <div
+    class="absolute bottom-10 left-0 right-0 px-8 sm:px-12 md:px-24 flex gap-8 text-slate-700 text-2xl"
+  >
+    {
+      siteConfig.social?.email && (
+        <a
+          href={`mailto:${siteConfig.social.email}`}
+          aria-label="Email"
+          class="hover:text-[var(--accent-color)] transition-colors duration-300"
+        >
+          ✉
+        </a>
+      )
+    }
+
+    {
+      siteConfig.social?.linkedin && (
+        <a
+          href={siteConfig.social.linkedin}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="LinkedIn"
+          class="hover:text-[var(--accent-color)] transition-colors duration-300 font-semibold"
+        >
+          in
+        </a>
+      )
+    }
+
+    {
+      siteConfig.social?.github && (
+        <a
+          href={siteConfig.social.github}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub"
+          class="hover:text-[var(--accent-color)] transition-colors duration-300"
+        >
+          GitHub
+        </a>
+      )
+    }
+  </div>
+</div>
